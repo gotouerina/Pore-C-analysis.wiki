@@ -41,5 +41,5 @@ I recommand Wf-pore-C(https://github.com/epi2me-labs/wf-pore-c) for align and an
 调整挂载结果
 
         /yahs-1.1/juicer post -o out_JBAT out_JBAT.review.assembly out_JBAT.liftover.agp $fasta
-        /yahs-1.1/agp_to_fasta  out_JBAT.FINAL.agp  $fasta > $fasta.v1.chr.fasta
+        /yahs-1.1/agp_to_fasta  out_JBAT.liftover.agp  $fasta > $fasta.v1.chr.fasta
         python juicer_assembly2agp_fa.py  out_JBAT.review.assembly  $fasta.chr.v1.fasta   $fasta.chr.v2.fasta  28 0 ##28是染色体数量
